@@ -41,7 +41,6 @@ const socials = [
   { label: "Scholar", href: profile.scholarUrl, Icon: IconScholar },
   { label: "Twitter", href: profile.twitterUrl, Icon: IconTwitter },
   { label: "Instagram", href: profile.instagramUrl, Icon: IconInstagram },
-  { label: "Website", href: profile.homepageUrl, Icon: IconGlobe },
 ];
 
 export default function Home() {
@@ -354,14 +353,6 @@ export default function Home() {
                         <li key={b}>{b}</li>
                       ))}
                     </ul>
-                    <a
-                      className="btn btn--ghost"
-                      href={p.linkUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Visit site <IconArrowUpRight size={15} />
-                    </a>
                   </div>
                 </article>
               </Reveal>
