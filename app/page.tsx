@@ -41,7 +41,6 @@ const socials = [
   { label: "Scholar", href: profile.scholarUrl, Icon: IconScholar },
   { label: "Twitter", href: profile.twitterUrl, Icon: IconTwitter },
   { label: "Instagram", href: profile.instagramUrl, Icon: IconInstagram },
-  { label: "Website", href: profile.homepageUrl, Icon: IconGlobe },
 ];
 
 export default function Home() {
