@@ -353,14 +353,6 @@ export default function Home() {
                         <li key={b}>{b}</li>
                       ))}
                     </ul>
-                    <a
-                      className="btn btn--ghost"
-                      href={p.linkUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Visit site <IconArrowUpRight size={15} />
-                    </a>
                   </div>
                 </article>
               </Reveal>

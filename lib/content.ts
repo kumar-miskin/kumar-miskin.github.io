@@ -9,7 +9,6 @@ export const profile = {
   phone: "+1 (312) 975-4142",
   location: "Mountain View, CA",
   resumeUrl: "/cv.pdf",
-  homepageUrl: "https://sites.google.com/view/kumarpmiskin/",
   scholarUrl:
     "https://scholar.google.com/citations?user=AWJb6VwAAAAJ&hl=en",
   linkedinUrl: "https://www.linkedin.com/in/kumar-miskin",
@@ -202,8 +201,6 @@ export const projects = [
       "Infra agent generates Terraform/Kubernetes changes validated through custom MCP tool servers, raises a PR, and applies via Atlantis + ArgoCD.",
       "Shipped full-stack (Next.js 15, Flask, Docker, real-time chain-of-thought UI); grew to 4 customers within 3 months.",
     ],
-    linkLabel: "Website",
-    linkUrl: profile.homepageUrl,
   },
 ];
 
