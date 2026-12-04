@@ -75,14 +75,24 @@ export default function BuildingLive() {
           fetch(`${API}/users/${USER}/events/public?per_page=100`),
           ...FEATURED_REPOS.map((name) => fetch(`${API}/repos/${USER}/${name}`)),
         ]);
-        if (!evRes.ok || repoRes.some((r) => !r.ok)) throw new Error("api");
+        if (!evRes.ok) throw new Error("api");
         const ev = ((await evRes.json()) as GhEvent[]).filter((e) =>
           EVENT_REPOS.has(e.repo.name)
         );
-        const rp = (await Promise.all(repoRes.map((r) => r.json()))) as GhRepo[];
+        // One failed repo lookup must not throw away the rest: keep the
+        // snapshot entry for that repo and use live data for the others.
+        const rp = await Promise.all(
+          repoRes.map(async (r, i) =>
+            r.ok
+              ? ((await r.json()) as GhRepo)
+              : ((snapshot.repos as GhRepo[]).find(
+                  (x) => x.name === FEATURED_REPOS[i]
+                ) ?? null)
+          )
+        );
         if (cancelled) return;
         setEvents(ev);
-        setRepos(rp);
+        setRepos(rp.filter((x): x is GhRepo => x !== null));
         setLive(true);
       } catch {
         if (!cancelled) setLiveFailed(true);
