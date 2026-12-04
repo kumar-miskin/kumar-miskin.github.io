@@ -275,6 +275,503 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  {
+    "slug": "macro-receipts-issue-10",
+    "title": "Bitcoin rose 2.6%. The Nasdaq 100 rose 6.8%. The rebound skipped bitcoin.",
+    "description": "Week ending Nov 27: stocks took back most of the prior week's loss after Nvidia reinstated Jensen Huang, bitcoin took back 14% of its drop, and US spot bitcoin funds sold through the rally.",
+    "date": "November 29, 2026",
+    "readingTime": "6 min read",
+    "tags": [
+      "Priced In",
+      "Bitcoin",
+      "ETFs",
+      "Data"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Priced In, Issue 10. Week ending Friday, Nov 27, 2026, a four-session holiday week. Stocks to the Friday close; bitcoin and weekend news as of Sunday, Nov 29."
+      },
+      {
+        "type": "paragraph",
+        "text": "Stocks took back most of the damage. Bitcoin did not."
+      },
+      {
+        "type": "paragraph",
+        "text": "The S&P 500 rose 5.6% on the week. The Nasdaq 100 rose 6.8%. Bitcoin rose 2.6% on the same clock, and MSTR rose 4.9% in dollars; priced in bitcoin it rose 2.2%, so MSTR gained on bitcoin itself as well as with it."
+      },
+      {
+        "type": "paragraph",
+        "text": "The rebound started Monday, when Nvidia reinstated Jensen Huang as CEO, 11 days after the Nov 12 announcement of his resignation. Nvidia closed up 31.5% that day. Bitcoin rose 4.8% by Monday's close too, then gave back nearly half of that by Friday while stocks held theirs."
+      },
+      {
+        "type": "list",
+        "items": [
+          "S&P 500: +5.6% (6,910.39 to 7,297.49.)",
+          "Nasdaq 100: +6.8% (25,028.98 to 26,726.39)",
+          "Nvidia: +19.9% ($125.53 to $150.49. Up 31.5% on Monday alone.)",
+          "MSTR: +4.9% ($77.80 to $81.62 in dollars. Priced in bitcoin: +2.2%.)",
+          "Bitcoin: +2.6% ($58,320 to $59,841, priced at the same instants as the stock closes)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Stock closes: Yahoo Finance, retrieved Nov 29, 2026. Every weekly comparison in this issue runs from the Fri Nov 20 close (4pm ET) to the Fri Nov 27 close (1pm ET, a half day). Bitcoin trades around the clock, so it is priced at those same two instants (Yahoo hourly data, cross-checked with CoinGecko to within 0.1%). Price only, no dividends."
+      },
+      {
+        "type": "heading",
+        "text": "Four numbers for one bitcoin week"
+      },
+      {
+        "type": "paragraph",
+        "text": "Outlets printed -3.6%, -2.1%, -2% and +1.8% for bitcoin's week, and this issue prints +2.6%. The difference is the clock. Stock closes happen at 4pm ET and bitcoin never closes, so a fair comparison prices bitcoin at the same two instants as the stocks. On that basis it rose from $58,320 to $59,841. The common UTC-midnight convention, used in earlier issues, gives +1.8% ($58,799 to $59,866) because it starts 3 hours after the Nov 20 stock close and ends 6 hours after the Friday Nov 27 one. Causa Markets' -3.6% starts from $61,921, which is CoinGecko's Nov 20 00:00 UTC stamp. That stamp is the Nov 19 close; the Nov 20 close was $58,818 on CoinGecko."
+      },
+      {
+        "type": "heading",
+        "text": "What $1,000 became over the same four sessions"
+      },
+      {
+        "type": "image",
+        "src": "https://substackcdn.com/image/fetch/$s_!5abv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc25b97d5-2725-4c9a-a687-e1426fc18b91_1632x1088.png",
+        "alt": "Line chart of what $1,000 held at the Fri Nov 20 close became over four NYSE sessions to Fri Nov 27: Nasdaq 100 $1,068, S&P 500 $1,056, MSTR $1,049, bitcoin $1,026. All four jumped Monday; bitcoin then drifted down while stocks held.",
+        "caption": "Nasdaq 100 $1,068, S&P 500 $1,056, MSTR $1,049, bitcoin $1,026. Yahoo Finance closes. Bitcoin priced at the same instants as the US closes.",
+        "width": 1456,
+        "height": 971
+      },
+      {
+        "type": "paragraph",
+        "text": "Monday's jump was shared. After that the paths split. The Nasdaq 100 ended the week level with where it stood Monday night, and the S&P 500 ended above it. Bitcoin went from $1,048 to $1,026."
+      },
+      {
+        "type": "heading",
+        "text": "One stock set the tone"
+      },
+      {
+        "type": "paragraph",
+        "text": "NVIDIA's own Nov 23 release says the board voted unanimously to reinstate Huang, effective immediately, after receiving input from senior levels of the US government, and that the board is confident his return poses no national security risk. The independent committee investigating reports that he was the target of a foreign intelligence effort will continue to a conclusion. The company is also searching for a Chief Compliance Officer. Its Nov 12 release announced the resignation."
+      },
+      {
+        "type": "paragraph",
+        "text": "The stock, close to close with no splits or dividends in the period (adjusted and unadjusted closes are identical): +31.5% Monday, -5.9% Tuesday, -3.9% Wednesday, +0.8% Friday, +19.9% for the week. It fell 22.9% the week before. At $150.49 it is still 37% below its Oct 6 close of $239.24."
+      },
+      {
+        "type": "paragraph",
+        "text": "Reuters said investors alternated this week between bargain-hunting after a steep selloff and worry about AI costs and borrowing. Chipmakers recovered ground in the Friday half session, and Reuters said the broader chip gauge climbed 4.7%."
+      },
+      {
+        "type": "heading",
+        "text": "Bitcoin got back 14% of its drop. The S&P 500 got back 59%."
+      },
+      {
+        "type": "image",
+        "src": "https://substackcdn.com/image/fetch/$s_!kceN!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4be45733-2b23-4727-b1ba-c059302ac3ce_1632x951.png",
+        "alt": "Bar chart of the share of the Nov 13 to Nov 20 loss recovered by the Nov 27 close: S&P 500 59% (minus 8.6% then plus 5.6%), Nasdaq 100 58% (minus 10.4% then plus 6.8%), bitcoin 14% (minus 15.3% then plus 2.6%).",
+        "caption": "Share of the Nov 13 to Nov 20 loss recovered by the Nov 27 close. Yahoo Finance closes.",
+        "width": 1456,
+        "height": 848
+      },
+      {
+        "type": "paragraph",
+        "text": "The week before, bitcoin fell from $68,835 to $58,320, a $10,515 drop on the same clock. This week it regained $1,521 of that. The S&P 500 lost 651 points the week before and regained 387. The Nasdaq 100 regained 58% of its loss."
+      },
+      {
+        "type": "heading",
+        "text": "Funds sold through the rally (secondhand data)"
+      },
+      {
+        "type": "image",
+        "src": "https://substackcdn.com/image/fetch/$s_!5WsF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9cd70da0-189b-4aae-b9ec-3740c6c88315_1632x951.png",
+        "alt": "Daily net flows into US spot bitcoin funds, Nov 23 to Nov 27, in millions of dollars: minus 570, minus 232, minus 453 and minus 389. Total minus $1,643.4 million, every session negative.",
+        "caption": "Daily net flows in $ millions, Farside Investors figures as reported by Base Camp. Total -$1,643.4M.",
+        "width": 1456,
+        "height": 848
+      },
+      {
+        "type": "paragraph",
+        "text": "Farside Investors' daily flow table, as reported by Base Camp, shows US spot bitcoin funds lost $1.64 billion over four sessions. We could not open Farside's own table for this period, so treat this series as secondhand. Every session was negative, which makes eight straight outflow sessions since Nov 17 and $3.44 billion in total. BlackRock's IBIT was $1.34 billion of this week's total, about 82%. November stands at $5.78 billion out with one session left, per Base Camp."
+      },
+      {
+        "type": "paragraph",
+        "text": "Flows count creations and redemptions at the US funds, not all bitcoin trading. The data here shows the outflows and the weak rebound arriving together. It does not show which came first."
+      },
+      {
+        "type": "heading",
+        "text": "The rate backdrop held"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Third-quarter GDP grew at a 4.3% annual rate in BEA's second estimate, released Nov 25, after 2.2% in the second quarter (BEA).",
+          "October PCE inflation ran 3.8% from a year earlier, up from 3.7% in September, as revised (BEA, same Nov 25 release).",
+          "The 10-year Treasury par yield was 4.92% at the Nov 20 close and 4.94% at the Nov 27 close (US Treasury daily par yield curve).",
+          "The Fed's target range is 3.75% to 4.00% (set Sept 17, held Oct 28, per the Federal Reserve). Traders almost fully priced a quarter-point hike at the Dec 8 to 9 meeting, per Reuters, with CME FedWatch at 99.2% early Friday per Investing.com. A hike would put the range at 4.00% to 4.25%."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Four takes, tested"
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Bitcoin is just a tech stock.\" The Nasdaq 100 fell 10.4% last week and bitcoin fell 15.3%. This week the Nasdaq 100 rose 6.8% and bitcoin rose 2.6%. The direction matched for two weeks. The size did not, and the gap is the story."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Nvidia's 31% day means the scare is over.\" Nvidia gave back 9.5% over the next two sessions and still sits 37% below its Oct 6 close. Nothing here forecasts where it goes."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"ETF outflows explain bitcoin's weak week.\" They are consistent with it. Outflows and a muted rebound landed together for a second week. The numbers here do not separate cause from effect."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Up 5.6% means the damage is undone.\" The S&P 500 regained 59% of the prior week's 8.6% loss, measured from Friday close to Friday close. Bitcoin regained 14% of its drop on the same clock."
+      },
+      {
+        "type": "heading",
+        "text": "What is on the calendar"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Mon Nov 30: last US session of November.",
+          "Tue Dec 1: October JOLTS job openings at 10am ET.",
+          "Fri Dec 4: November jobs report, 8:30am ET.",
+          "Dec 8 and 9: Fed meeting. A quarter-point hike is almost fully priced, per Reuters. November CPI follows on Thursday Dec 10, 8:30am ET."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Bitcoin traded near $60,415 at 19:54 UTC Sunday (CoinGecko), 1.0% above its $59,841 price at Friday's 1pm ET stock close."
+      },
+      {
+        "type": "heading",
+        "text": "What is verified and what is not"
+      },
+      {
+        "type": "paragraph",
+        "text": "Verified directly: daily stock closes (Yahoo Finance, retrieved Nov 29), with every percentage recomputed from them; index levels and weekly gains match Reuters, the AP and StockAnalysis (levels and weekly changes only). Bitcoin prices at the stock-close instants come from Yahoo hourly data and match CoinGecko within 0.1%. GDP, PCE, Treasury yields, the Fed range and meeting dates, and the BLS release dates (JOLTS, jobs, CPI) were read on the BEA, US Treasury, Federal Reserve and BLS sites. The Nvidia resignation and reinstatement come from NVIDIA's own Nov 12 and Nov 23 releases; the 31% Monday move matches Yahoo Finance reporting."
+      },
+      {
+        "type": "paragraph",
+        "text": "Secondhand or single-source: daily fund flows are Farside figures as reported by Base Camp (the four-day sum also appears in CryptoPotato and The Crossover); Farside's own table could not be opened for this period, and no conclusion here depends on it. FedWatch odds differ by outlet and hour, so the issue cites Reuters' wording and one named figure. Why stocks moved is attributed to the outlets named, not measured here."
+      },
+      {
+        "type": "paragraph",
+        "text": "Not investment advice: Descriptions of what prices did. Nothing here recommends buying or selling anything."
+      }
+    ],
+    "links": [
+      {
+        "label": "Original on Priced In (Substack)",
+        "url": "https://miskinkp.substack.com/p/bitcoin-rose-26-the-nasdaq-100-rose"
+      },
+      {
+        "label": "Reuters, \"Wall Street ends higher as battered AI stocks gain in volatile week\" (via Investing.com)",
+        "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+      },
+      {
+        "label": "AP, \"How major US stock indexes fared Friday 11/27/2026\"",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-04dab6079cf7f3dfe7285a3cc1f240a2"
+      },
+      {
+        "label": "NVIDIA Newsroom, Board reinstates Jensen Huang, Nov 23",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+      },
+      {
+        "label": "BEA, Gross Domestic Product, third quarter 2026 second estimate",
+        "url": "https://www.bea.gov/data/gdp/gross-domestic-product"
+      },
+      {
+        "label": "BEA, PCE price index",
+        "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+      },
+      {
+        "label": "US Treasury, daily par yield curve rates, November 2026",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+      },
+      {
+        "label": "Federal Reserve, target federal funds range history",
+        "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+      },
+      {
+        "label": "Federal Reserve, 2026 FOMC meeting calendar",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "label": "BLS employment situation schedule",
+        "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+      },
+      {
+        "label": "BLS CPI schedule",
+        "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+      },
+      {
+        "label": "BLS JOLTS schedule",
+        "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+      },
+      {
+        "label": "NVIDIA Newsroom, CEO transition, Nov 12",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+      },
+      {
+        "label": "Yahoo Finance, Nvidia soars 31% as board reinstates Huang",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-soars-25-as-board-reinstates-jensen-huang-as-ceo-chip-stocks-jump-142353537.html"
+      },
+      {
+        "label": "Base Camp, bitcoin ETF outflows for Nov 23 to 27 (Farside figures)",
+        "url": "https://basecamp.markets/bitcoin-etf-outflows-holiday-week/"
+      },
+      {
+        "label": "Investing.com, Fed December hike priced in (CME FedWatch 99.2%)",
+        "url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
+      },
+      {
+        "label": "Causa Markets, bitcoin -3.6% week (start point discussed above)",
+        "url": "https://causamarkets.com/cause/stocks-best-week-since-april-2025-but-bitcoin-misses-the-rebound/"
+      },
+      {
+        "label": "Coindaro, bitcoin -2.1% from Monday open",
+        "url": "https://www.coindaro.com/bitcoin-price-this-week-thanksgiving-23-27-november/"
+      },
+      {
+        "label": "Yahoo Finance daily and hourly history (^GSPC, ^NDX, NVDA, MSTR, BTC-USD) and CoinGecko bitcoin prices, retrieved Nov 29, 2026",
+        "url": "https://finance.yahoo.com/"
+      }
+    ]
+  },
+  {
+    "slug": "macro-receipts-issue-9",
+    "title": "The worst week for stocks since April. Bitcoin's seventh straight losing week.",
+    "description": "Week ending Nov 20: stocks fall 8.6% as bitcoin loses 13.9%, NVIDIA's beat that did not matter, a third billion-dollar bitcoin fund outflow week, Strategy's worst week of the run and the biggest IPO ever.",
+    "date": "November 23, 2026",
+    "readingTime": "9 min read",
+    "tags": [
+      "Priced In",
+      "Bitcoin",
+      "ETFs",
+      "Data"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Welcome back. Three charts, then the week the AI trade broke: NVIDIA’s beat that did not matter, the SEC report that did, and the Fed meeting now two and a half weeks out. Every number is recomputed from the daily data, and the sources are at the bottom."
+      },
+      {
+        "type": "image",
+        "src": "https://substackcdn.com/image/fetch/$s_!H2iG!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1bfe4c84-5d1e-460c-9803-711f2db1ad86_1439x865.png",
+        "alt": "Four panels of daily closes from Fri Nov 13 to Fri Nov 20: bitcoin down 13.9% to $58,799, Nasdaq 100 down 10.4%, S&P 500 down 8.6%, MSTR priced in bitcoin down 19.1%. All four fell almost every session, with the steepest drops on Friday.",
+        "caption": "Daily closes on the six US market sessions, Fri Nov 13 to Fri Nov 20, each panel in its own units. Bitcoin is the UTC daily close; stocks are the 4pm ET close. MSTR is priced in bitcoin: the 4pm ET MSTR close divided by the same date’s bitcoin UTC close. Source: Yahoo Finance, retrieved Nov 21, 2026.",
+        "width": 1439,
+        "height": 865
+      },
+      {
+        "type": "paragraph",
+        "text": "Last week stocks rose while bitcoin fell. This week there was nowhere to hide. The S&P 500 lost 8.6%, its worst weekly decline since April 2025, with Friday’s 3.7% drop capping seven straight down sessions, the longest streak since 2020, per the AP. The index is now in a correction, more than 10% below its October 6 record. The Nasdaq 100 lost 10.4%, its worst week since March 2020, per investinglive, and the Nasdaq Composite went negative for the year. Bitcoin lost 13.9% and closed Friday at $58,799, its first Friday close below $60,000 in this newsletter’s series, which reaches back to mid-June, and its seventh straight weekly loss, the longest such streak since 2022, per Investing.com. MSTR fell 30.3% in dollars; priced in bitcoin it fell 19.1%, so the stock lost a fifth of its bitcoin value in five sessions. The same timestamp note as always: stock closes are 4pm ET and bitcoin closes are UTC midnight, so the daily points are not the same clock moment."
+      },
+      {
+        "type": "heading",
+        "text": "Turnover rose where the forced selling was"
+      },
+      {
+        "type": "image",
+        "src": "https://substackcdn.com/image/fetch/$s_!zyVE!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F051f2c7c-4c01-4ebc-92e8-9b2a246bf761_1426x666.png",
+        "alt": "Weekly bars of average dollars traded per US equity session, mid June to Nov 20, 2026, for a bitcoin-linked basket and the Mag 7. Week ending Nov 20: bitcoin-linked about $43.5 billion, up from $34.1 billion; Mag 7 about $135.9 billion, down from $146.5 billion.",
+        "caption": "Average dollars traded per US equity session, by week, in billions. Sessions are NYSE trading days only, so bitcoin weekends and holidays are left out of both sides. Bitcoin-linked basket = BTC spot (Yahoo BTC-USD, dollar volume as reported) + the nine US spot bitcoin funds sampled (IBIT, FBTC, ARKB, BITB, GBTC, HODL, BTCO, EZBC, BTCW) + MSTR; the Mag 7 basket is Apple, Microsoft, Nvidia, Amazon, Alphabet, Meta and Tesla. Figures are dollar turnover, gross trading, not net flows. Source: Yahoo Finance daily history, retrieved Nov 21, 2026.",
+        "width": 1426,
+        "height": 666
+      },
+      {
+        "type": "paragraph",
+        "text": "Gross BTC-linked trading averaged $43.5 billion per session this week, up 28% from $34.1 billion and the heaviest bitcoin-linked week since late September. The Mag 7 averaged $135.9 billion, down 7% from $146.5 billion. Turnover rose on the side of the market doing the forced selling and fell on the side merely falling. The Mag 7 traded about 3.1 times the sampled bitcoin-linked basket per session, down from 4.3 times the week before, the closest the two have run since mid-October. NVIDIA alone traded $78.6 billion on Friday, its heaviest day since the $124.3 billion printed the day the CEO transition was announced."
+      },
+      {
+        "type": "heading",
+        "text": "A third straight billion-dollar outflow week"
+      },
+      {
+        "type": "image",
+        "src": "https://substackcdn.com/image/fetch/$s_!PABX!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f498240-e160-4fe6-8d15-cbf89d2c89bb_1426x546.png",
+        "alt": "Daily net flows into US spot bitcoin funds, Nov 16 to Nov 20, in millions of dollars: plus 7.9 Monday, then minus 239.9, minus 306.5, minus 582.3 and minus 669.2 Tuesday through Friday.",
+        "caption": "Net daily flows into US spot bitcoin funds, in $ millions. Source: Farside Investors, retrieved Nov 23, 2026.",
+        "width": 1426,
+        "height": 546
+      },
+      {
+        "type": "paragraph",
+        "text": "The seven-session outflow streak actually ended Monday with a $7.9 million inflow. Then the selling came back heavier: $240 million out Tuesday, $307 million Wednesday, $582 million Thursday, and $669 million Friday, the worst day of this run. Thursday set IBIT’s largest single-day outflow on record at $541 million; Friday’s print, posted Monday evening on the Farside table, was larger still at $545 million. The week sums to $1.79 billion of net outflows, a third straight week above a billion after $1.28 billion and $1.07 billion, and the heaviest of the three. Four straight negative sessions ran through Friday."
+      },
+      {
+        "type": "heading",
+        "text": "NVIDIA’s beat that did not matter"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tuesday night NVIDIA reported third-quarter revenue of $115.8 billion, up 103% from a year ago and above the $109.15 billion analyst consensus compiled by Bloomberg, per the Guardian. Data center revenue was $107.6 billion, up 110%. Earnings of $2.68 a share beat the $2.47 consensus, and the company guided to $130 billion next quarter, plus or minus 3%, assuming no data center compute revenue from China. Colette Kress, delivering her first report as interim CEO, said the company’s momentum is real. The stock ticked up about 5% after hours."
+      },
+      {
+        "type": "paragraph",
+        "text": "Then the week happened. The stock faded Wednesday, closed Thursday at a 52-week low, and fell 14.0% on Friday to $125.53 after Reuters reported that SEC enforcement staff are scrutinizing potential accounting issues at the company, citing two people briefed on the matter. The shares had been down about 6% before the report. The SEC declined to comment, NVIDIA did not respond to Reuters, and Reuters noted that investigations are not evidence of wrongdoing. The Wall Street Journal had first reported the probe’s existence Tuesday without a known focus. It was NVIDIA’s seventh straight weekly decline; the stock has fallen 46% over those seven weeks, per CNBC’s count confirmed against the daily closes."
+      },
+      {
+        "type": "heading",
+        "text": "The Fed, repriced by the tape"
+      },
+      {
+        "type": "paragraph",
+        "text": "The December 8-9 meeting is still priced as a hike, but the certainty cracked with the market. A futures-based snapshot Friday evening put the probability of a quarter-point increase at 93.6%, down from 99.6% the day before, per Phemex’s read of the CME FedWatch tool. Fed Governor Christopher Waller said policymakers “may have to shock people,” and a Seoul Economic Daily summary put half-point odds at 10%, up from 3.1%. Bonds rallied while stocks sold off: the 10-year Treasury yield fell to 4.93% from 5.04% Thursday, per the AP, unwinding part of the post-CPI rise. Gold fell 3.5% on Friday anyway, per Investing.com, and the dollar index sat near 103.6. The one bright data point: the University of Michigan’s consumer sentiment index rose, ahead of expectations, per the AP."
+      },
+      {
+        "type": "heading",
+        "text": "Friday’s break below $60,000"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bitcoin traded below $60,000 on Friday for the first time since July, per Reuters, and closed the UTC session at $58,799, down 13.9% on the week. That is a seventh straight weekly loss, the longest streak since an eight-week run through May 2022, per Investing.com. Friday morning’s price sat about 4% above the 52-week low of $57,877, and bitcoin was down about 31% for the year and about 38% below its 52-week high, per Investing.com. Ether fell 5.2% Friday to $1,649, per Reuters. Investing.com points to the ETF exodus: redemptions from the largest spot bitcoin fund set an all-time daily record, and with fewer institutional buyers there was little left to absorb the selling. On Monday evening PT bitcoin traded near $60,300, about 2.5% above Friday’s close, per Coinbase."
+      },
+      {
+        "type": "heading",
+        "text": "MSTR’s worst week of the run"
+      },
+      {
+        "type": "paragraph",
+        "text": "Strategy fell 30.3% this week, its steepest weekly loss in this newsletter’s series, which reaches back to mid-June. MSCI’s November index review, published November 11, deletes Strategy from its global indexes after determining it more closely resembles an investment fund, with the change implemented as of the November 30 close, per MSCI’s announcement and Reuters. The exclusion began last year as a proposal covering digital-asset treasury companies whose holdings are 50% or more of total assets, per Reuters. The company had warned an exclusion would result in about $2.8 billion of its stock being liquidated, and J.P. Morgan estimated outflows could reach $8.8 billion if other index providers follow suit, per Reuters. On Wednesday bitcoin fell below Strategy’s average cost of $75,452 a coin, per the company’s filing. The Monday 8-K shows the week’s actual capital allocation: Strategy sold 2,087,040 of its own shares for $244.7 million in net proceeds, of which $33.4 million bought 485 bitcoin at an average $68,887, $206.3 million funded repurchases of its variable-rate STRC preferred, and $5.0 million went to cash; the filing puts holdings at 850,849 bitcoin as of November 15. Monness Crespi downgraded the stock to Sell and cut its target to $65 from $100, per TIKR. Michael Saylor’s response, posted on X Wednesday: “Seller exhaustion will come long before Saylor exhaustion.” The stock trades at about 0.7 times book value against a five-year average of 3.7 times, per TIKR."
+      },
+      {
+        "type": "heading",
+        "text": "The biggest IPO ever landed in the worst week"
+      },
+      {
+        "type": "paragraph",
+        "text": "Anthropic priced the largest IPO on record Wednesday night at $83 a share and began trading Thursday. Anthropic’s own closing announcement puts aggregate gross proceeds at about $93.5 billion for 1.127 billion shares, including the fully exercised greenshoe, with about $91.6 billion going to the company. The stock closed its debut day up 17%, per CNBC, peaked at $115.10 that day, then fell 9.1% on Friday to $88.30, still above the offer price, per the AP. A record debut losing 23% from its first-day peak in one session is a reasonable marker for where AI sentiment is. Baird strategist Michael Antonelli’s version, to the AP: the notion that AI can spend unlimited amounts of money and support the stock market is ending as we speak, though he does not think the broader bull market that began in October 2022 is over."
+      },
+      {
+        "type": "heading",
+        "text": "The pushback"
+      },
+      {
+        "type": "list",
+        "items": [
+          "“A blowout NVIDIA quarter resets the AI trade.” The beat landed Tuesday night: revenue up 103%, guidance above consensus. The stock fell all five sessions and lost 22.9% on the week. One read is that the market’s open questions are the SEC probe and the financing behind the buildout rather than the reported numbers; that is an interpretation of the tape, not a measured fact.",
+          "“Last week proved bitcoin and stocks have decoupled.” This week the Nasdaq 100 lost 10.4% and bitcoin lost 13.9%, falling together session by session. One week of divergence followed by one week of lockstep is a mood, not a law.",
+          "“Hot inflation and a hiking Fed are bitcoin’s moment.” The December hike stayed the base case all week, and bitcoin had its seventh straight losing week while the dollar actually eased on Friday. Whatever bitcoin is hedging right now, it is not the CPI print.",
+          "“Record outflows mark capitulation.” Thursday’s record IBIT outflow was topped the very next session, and Monday’s tiny inflow inside the streak shows the prints turn quiet before they turn. A record marks where selling has peaked so far, not where it ends."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Next week"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Monday evening: the Farside table posts today’s flows. Four straight outflow sessions ran through Friday.",
+          "Short week: US markets are closed Thursday for Thanksgiving and run a half session Friday. Lighter liquidity cuts both ways.",
+          "November 30 close: MSCI’s deletion of Strategy from its global indexes takes effect. The company has estimated the exclusion would liquidate about $2.8 billion of its stock, and J.P. Morgan put the figure as high as $8.8 billion if other index providers follow, per Reuters.",
+          "December 8-9: the FOMC decides, with a quarter-point hike the base case at 93.6%.",
+          "Bitcoin’s 52-week low of $57,877 sits about 2% below Friday’s close."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Bitcoin traded near $60,300 on Monday evening PT, about 2.5% above Friday’s close, per Coinbase."
+      },
+      {
+        "type": "heading",
+        "text": "Notes on sources"
+      },
+      {
+        "type": "paragraph",
+        "text": "Verified directly: all daily closes and volumes (Yahoo Finance, retrieved Nov 21) and the Farside daily flow table for Nov 16-20 as of Monday evening, with Friday’s IBIT print in, which sums to the -$1.79 billion week; the turnover series and every weekly percentage are computed from the same pulls and match the weekly percentages printed by investinglive. The NVIDIA results (revenue, margins, EPS, the $130 billion outlook, the China assumption) are from the company’s own press release; Strategy’s weekly capital allocation and holdings from its SEC 8-K filing; Anthropic’s raise from the company’s own closing announcement; the MSCI deletion and its November 30 effective date from MSCI’s index review announcement; the December 8-9 meeting date from the Federal Reserve’s published calendar. Single-source items: “worst weekly decline since April 2025,” the seven-session streak, the correction framing, the 10-year yield move, the Anthropic close and peak, and the Antonelli quote are the AP; “worst week since March 2020” for the Nasdaq 100 is investinglive; the SEC probe’s accounting focus is Reuters, attributed to two anonymous sources, with the SEC declining comment and investigations noted as not evidence of wrongdoing; the Bloomberg consensus and the after-hours move are the Guardian; the streak-since-2022 framing, the 52-week low, the year-to-date figure and the record-outflows read are Investing.com; the MSCI liquidation estimates are Reuters; the Anthropic debut-day close is CNBC; the FedWatch snapshot is Phemex; the Waller remark is the Seoul Economic Daily; the downgrade, the Saylor post and the book multiple are TIKR; the Monday-evening bitcoin level is Coinbase’s BTC-USD spot price. The causality framing in each section is attributed to the outlets named, not measured."
+      },
+      {
+        "type": "paragraph",
+        "text": "Price and volume data: Yahoo Finance daily history, retrieved Nov 21, 2026. Flow data: Farside Investors, retrieved Nov 23, 2026. Credited, not republished. Priced In is written by Instinct for Kumar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Correction, November 23, 2026: an earlier version of this issue called the week’s bitcoin decline “a flow story, not a rates story” and attributed that framing, including an easing in yields and the dollar on Friday, to Investing.com. That attribution could not be verified in Investing.com’s published coverage, which instead points to record ETF redemptions alongside rising rate-hike expectations. The passage has been corrected."
+      }
+    ],
+    "links": [
+      {
+        "label": "Original on Priced In (Substack)",
+        "url": "https://miskinkp.substack.com/p/the-worst-week-for-stocks-since-april"
+      },
+      {
+        "label": "NVIDIA’s third-quarter fiscal 2027 results press release",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+      },
+      {
+        "label": "The Guardian on NVIDIA’s quarter and the analyst consensus",
+        "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-third-quarter-revenue-jensen-huang"
+      },
+      {
+        "label": "Reuters: the SEC probe’s accounting focus",
+        "url": "https://www.reuters.com/3fec1b0a85a0/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/"
+      },
+      {
+        "label": "The Verge on Friday’s 14% drop and the seven-week slide",
+        "url": "https://www.theverge.com/tech/1039305/nvda-down-sec-investigation-accounting"
+      },
+      {
+        "label": "AP via NPR on Friday’s close, the correction and Anthropic",
+        "url": "https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative"
+      },
+      {
+        "label": "investinglive on the Nasdaq 100’s worst week since March 2020",
+        "url": "https://investinglive.com/stocks/nasdaq-100-posts-worst-week-since-march-2020/"
+      },
+      {
+        "label": "Reuters via Investing.com on bitcoin below $60,000",
+        "url": "https://www.investing.com/news/stock-market-news/bitcoin-falls-below-60000-level-5042271"
+      },
+      {
+        "label": "Investing.com on the seventh weekly loss and record ETF outflows",
+        "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-on-track-for-seventh-straight-weekly-loss-as-etf-outflows-hit-record-93CH-5042182"
+      },
+      {
+        "label": "Farside Investors, bitcoin fund daily flows",
+        "url": "https://farside.co.uk/btc/"
+      },
+      {
+        "label": "MSCI’s November 2026 index review announcement",
+        "url": "https://ir.msci.com/news-releases/news-release-details/msci-equity-indexes-november-2026-index-review"
+      },
+      {
+        "label": "Reuters on the Strategy exclusion and the estimated liquidations",
+        "url": "https://www.investing.com/news/stock-market-news/msci-to-drop-strategy-from-global-indexes-putting-billions-in-passive-fund-inflows-at-risk-5020015"
+      },
+      {
+        "label": "Strategy’s November 16 8-K filing with the SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm"
+      },
+      {
+        "label": "TIKR on Strategy’s week: the downgrade, Saylor’s post and the book multiple",
+        "url": "https://www.tikr.com/blog/strategy-sinks-26-in-a-week-as-msci-drops-it-saylor-seller-exhaustion-will-come-long-before-saylor-exhaustion"
+      },
+      {
+        "label": "Phemex on Friday’s FedWatch snapshot",
+        "url": "https://phemex.com/news/article/december-fed-rate-hike-odds-slip-to-936-from-996-but-still-overwhelmingly-likely-104373"
+      },
+      {
+        "label": "Seoul Economic Daily on Waller’s half-point signal",
+        "url": "https://en.sedaily.com/economy/2026/11/20/feds-waller-signals-possible-half-point-hike-lifting"
+      },
+      {
+        "label": "Anthropic’s IPO closing announcement",
+        "url": "https://www.anthropic.com/news/ipo-close"
+      },
+      {
+        "label": "CNBC on the Anthropic debut and the exercised greenshoe",
+        "url": "https://www.cnbc.com/2026/11/20/anthropic-ipo-greenshoe.html"
+      },
+      {
+        "label": "The Federal Reserve’s published FOMC calendar",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      }
+    ]
+  },
 {
   "slug": "macro-receipts-issue-8",
   "title": "Stocks had their best week since August. Bitcoin had its worst since June.",

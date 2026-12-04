@@ -1,5 +1,7 @@
 {
   "featuredRepos": [
+    "pkgcheck",
+    "apiverify",
     "materials-ml-tools",
     "onchain-research-notebooks",
     "bitcoin-macro-lab",
@@ -7,14 +9,34 @@
     "kumar-miskin.github.io"
   ],
   "upstreamPrs": [
-    { "repo": "mir-group/nequip", "number": 614 },
-    { "repo": "mir-group/nequip", "number": 616 },
-    { "repo": "ACEsuit/mace", "number": 1753 },
-    { "repo": "pyro-ppl/pyro", "number": 3496 },
-    { "repo": "petertodd/python-bitcoinlib", "number": 329 },
-    { "repo": "metatensor/featomic", "number": 447 }
+    {
+      "repo": "mir-group/nequip",
+      "number": 614
+    },
+    {
+      "repo": "mir-group/nequip",
+      "number": 616
+    },
+    {
+      "repo": "ACEsuit/mace",
+      "number": 1753
+    },
+    {
+      "repo": "pyro-ppl/pyro",
+      "number": 3496
+    },
+    {
+      "repo": "petertodd/python-bitcoinlib",
+      "number": 329
+    },
+    {
+      "repo": "metatensor/featomic",
+      "number": 447
+    }
   ],
   "eventRepos": [
+    "kumar-miskin/pkgcheck",
+    "kumar-miskin/apiverify",
     "kumar-miskin/materials-ml-tools",
     "kumar-miskin/onchain-research-notebooks",
     "kumar-miskin/bitcoin-macro-lab",

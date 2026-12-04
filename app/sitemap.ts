@@ -15,6 +15,8 @@ const ROUTES = [
   "/writing/macro-receipts-issue-5",
   "/writing/macro-receipts-issue-7",
   "/writing/macro-receipts-issue-8",
+  "/writing/macro-receipts-issue-9",
+  "/writing/macro-receipts-issue-10",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
