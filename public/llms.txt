@@ -1,0 +1,17 @@
+# Kumar Miskin
+> Personal site of Kumar Miskin: machine learning for materials and scientific discovery, open-source tools, and the Priced In newsletter on macro and bitcoin data.
+
+## Pages
+- [Home](https://kumar-miskin.github.io/): about, publications, experience, contact
+- [Writing](https://kumar-miskin.github.io/writing): longer write-ups behind the charts and analysis, including Priced In (formerly Macro Receipts)
+- [Building](https://kumar-miskin.github.io/building): recent tools, repos, upstream contributions and public GitHub activity
+
+## Free tools for people and agents
+- [Tools hub](https://kumar-miskin.github.io/tools/): small free tools, no signup. Registry for agents: https://kumar-miskin.github.io/tools/.well-known/tools.json and https://kumar-miskin.github.io/tools/llms.txt
+- [pkgcheck](https://kumar-miskin.github.io/pkgcheck/): paste a package.json or requirements.txt and find npm and PyPI packages that do not exist, are deprecated or are major versions behind. Has a CLI and an MCP tool, check_packages. Source: https://github.com/kumar-miskin/pkgcheck
+- [apiverify](https://github.com/kumar-miskin/apiverify): checks whether a Python API exists in an exact package version, from the package source. Answers verified, not_found or cannot_verify. On PyPI, with an MCP server.
+
+Both tools were built with AI help and are early versions.
+
+## Contact
+- GitHub: https://github.com/kumar-miskin
