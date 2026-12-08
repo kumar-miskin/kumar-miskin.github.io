@@ -276,6 +276,168 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    "slug": "macro-receipts-issue-11",
+    "title": "Stocks ended flat. Bitcoin fell 19.8%.",
+    "description": "Week ending Dec 4: the S&P 500 closed 42 cents below where it started, hiding a Friday AI selloff, a negative jobs report, and bitcoin's worst leg down this year.",
+    "date": "December 7, 2026",
+    "readingTime": "6 min read",
+    "tags": [
+      "Priced In",
+      "Bitcoin",
+      "Stocks",
+      "Data"
+    ],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Priced In, Issue 11. Week ending Friday, Dec 4, 2026. Stocks to the Friday close; bitcoin and Fed odds as of Monday morning, Dec 7."
+      },
+      {
+        "type": "paragraph",
+        "text": "The S&P 500 closed the week 42 cents below where it started. That number hides the week: a broad AI selloff on Friday, a negative jobs report, and bitcoin's worst leg down this year."
+      },
+      {
+        "type": "heading",
+        "text": "The week in eight numbers"
+      },
+      {
+        "type": "list",
+        "items": [
+          "S&P 500: -0.01%. 7,297.49 to 7,297.07. Up 1.5% through Thursday, down 1.5% on Friday.",
+          "Nasdaq 100: +0.6%. 26,726.39 to 26,895.39. Up 3.3% through Thursday, down 2.6% on Friday.",
+          "Nvidia: -7.8%. $150.49 to $138.81, all of it on Friday.",
+          "MSTR: -21.1%. $81.62 to $64.40. Priced in bitcoin: -1.6%.",
+          "Bitcoin: -19.8%. $59,843 to $47,981, priced at the same instants as the stock closes.",
+          "Gold (front-month futures): +3.9%. $3,639.60 to $3,783.30.",
+          "10-year Treasury yield: 5.02%. Rose from 4.94%.",
+          "WTI crude (front-month): +0.1%. $83.08 to $83.15."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Stock closes: Yahoo Finance, retrieved Dec 6, 2026. Every weekly comparison runs from the Fri Nov 27 close (1pm ET, a half day) to the Fri Dec 4 close (4pm ET). Bitcoin trades around the clock, so it is priced at those same two instants (Yahoo hourly data, cross-checked with CoinGecko to within 0.2%). Price only, no dividends."
+      },
+      {
+        "type": "heading",
+        "text": "A flat index hid a crash"
+      },
+      {
+        "type": "paragraph",
+        "text": "Through Thursday the week looked fine: the S&P 500 was up 1.5% and the Nasdaq 100 up 3.3%. Friday took it all back. The trigger was a Wall Street Journal report that OpenAI is falling short of its internal fourth-quarter revenue targets, which hit the whole AI trade. Nvidia fell 7.8% on the day. Oracle fell 9.4% to $97.52, a three-year low (Investing.com). The Nasdaq 100 fell 2.6%."
+      },
+      {
+        "type": "paragraph",
+        "text": "One week, two stories: the index investors check on their phones ended unchanged, while the stocks and assets that carried this year's gains fell hard."
+      },
+      {
+        "type": "image",
+        "src": "https://substackcdn.com/image/fetch/$s_!XQ1y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca4afc26-6f14-42dd-bdb3-bc528d3405de_1536x864.png",
+        "alt": "Indexed paths of $1,000 across the week for S&P 500, Nasdaq 100, gold, Nvidia, bitcoin and MSTR. All start at $1,000 on Nov 27; by Friday Dec 4, gold $1,039, Nasdaq 100 $1,006, S&P 500 $1,000, Nvidia $922, bitcoin $802, MSTR $789.",
+        "caption": "What $1,000 at the Nov 27 close became by Friday. Yahoo Finance closes; bitcoin priced at each stock close.",
+        "width": 1536,
+        "height": 864
+      },
+      {
+        "type": "heading",
+        "text": "Bitcoin fell 19.8%, and kept falling"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bitcoin fell 19.8% on the stock-market clock, from $59,843 to $47,981. Thursday's leg was -9.2%; CNBC quoted one data firm calling it bitcoin's largest capitulation day ever (single source, flagged below). On Friday it fell through $50,000, a level it had held for more than two years (Yahoo Finance; AP writes three years). The driver cited across AP, AFP and Yahoo Finance: anxiety that advances in AI and quantum computing could undermine the cryptography behind cryptocurrencies. CoinDesk counts nine straight weekly losses on its own clock."
+      },
+      {
+        "type": "paragraph",
+        "text": "The weekend added another leg. Bitcoin printed about $43,073 at midnight UTC Saturday night, steadied near $46,200 on Sunday afternoon, and traded around $47,600 on Monday morning (CoinGecko, 10:13am PT), about 0.7% under the Friday stock close and up about 2.7% over 24 hours."
+      },
+      {
+        "type": "paragraph",
+        "text": "On the clock, as always: this newsletter prices bitcoin at the stock-market closes, which gives -19.8%. The common UTC-midnight convention gives -26.6% ($59,834 on Nov 28 00:00 UTC to $43,927 on Dec 5 00:00 UTC), because almost the whole crash happened inside Friday's UTC day (-16.8% that day alone). Same market, two numbers, one week."
+      },
+      {
+        "type": "image",
+        "src": "https://substackcdn.com/image/fetch/$s_!60X0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14cb9a4e-aa18-4476-b1f5-373d444afd45_1536x864.png",
+        "alt": "Hourly bitcoin price from Nov 27 4pm ET to Sunday Dec 6, falling from around $60,000 through $50,000 on Friday to a low near $43,073 Saturday night before steadying near $46,200.",
+        "caption": "Hourly bitcoin price, Nov 27 4pm ET to Sunday Dec 6. Yahoo Finance hourly; Sunday price from CoinGecko.",
+        "width": 1536,
+        "height": 864
+      },
+      {
+        "type": "heading",
+        "text": "Money ran to gold, not to bitcoin"
+      },
+      {
+        "type": "paragraph",
+        "text": "The safety bid this week went to the metal. Gold rose 3.9% to $3,783.30 while bitcoin fell 19.8% and the AI leaders wobbled. The 10-year Treasury yield rose from 4.94% to 5.02%, back above 5%, so bonds were not the shelter either. Whatever hedge bitcoin was supposed to be in a tech scare, this week it traded as the riskiest asset on the board."
+      },
+      {
+        "type": "image",
+        "src": "https://substackcdn.com/image/fetch/$s_!Y0t6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7eeb2bfd-80d3-436e-935c-98a2b9f5ac71_1536x864.png",
+        "alt": "Indexed paths of $1,000 across the week for gold and bitcoin. Gold rises to $1,039 by Friday while bitcoin falls to $802.",
+        "caption": "Gold front-month futures vs bitcoin at stock closes. Yahoo Finance.",
+        "width": 1536,
+        "height": 864
+      },
+      {
+        "type": "heading",
+        "text": "Jobs fell, and the Fed may still hike"
+      },
+      {
+        "type": "paragraph",
+        "text": "Friday's jobs report: nonfarm payrolls fell a seasonally adjusted 6,000 in November (BLS), against forecasts for gains of about 86,000 to 90,000. Revisions cut another 78,000 from the prior two months (September -57,000, October -21,000). Yet the unemployment rate fell to 4.0%, the lowest since January 2025, because the labor force itself is shrinking through retirements and reduced immigration (AP)."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Fed decides Wednesday, Dec 9. Markets put a quarter-point hike at roughly 97% on Monday morning (Kalshi about 97%; CME FedWatch 96.6%), which would lift the target range from 3.75 to 4.00% up to 4.00 to 4.25%. A hike into a negative payroll print is the week's real statement: with inflation above the 2% target for about five and a half years, the Fed looks set to choose that side of its mandate."
+      },
+      {
+        "type": "heading",
+        "text": "The week ahead"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Wednesday, Dec 9: FOMC decision, 2pm ET. A 25bp hike is priced at roughly 97%.",
+          "All week: bitcoin after the $50,000 break: does $43,000 hold?",
+          "AI trade: any OpenAI response to the WSJ revenue report."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Notes on sourcing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Four items rest on a single or conflicting source: the \"largest capitulation day ever\" line (CNBC quoting one data firm); how long it has been since bitcoin traded under $50,000 (Yahoo Finance says more than two years, AP says three); the nine-week losing streak (CoinDesk's count, on its own clock, not recomputed here); and the OpenAI revenue shortfall (WSJ reporting relayed by Reuters and Yahoo Finance; OpenAI is private and publishes no quarterly figures)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sources: Yahoo Finance (closes, yields, futures, hourly bitcoin), CoinGecko (Sunday price and stamps), BLS Employment Situation (USDL-26-1747), AP, Reuters, CNBC, AFP, BBC, CoinDesk, Investing.com, Kalshi, Brokercaster. Computed with Python. Not investment advice. Stock closes as of Friday, Dec 4; bitcoin and Fed odds as of Monday morning, Dec 7."
+      }
+    ],
+    "links": [
+      {
+        "label": "Original on Priced In (Substack)",
+        "url": "https://miskinkp.substack.com/p/stocks-ended-flat-bitcoin-fell-198"
+      },
+      {
+        "label": "BLS, Employment Situation, November 2026 (USDL-26-1747)",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "label": "AP, stocks, bitcoin and rates coverage",
+        "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
+      },
+      {
+        "label": "CoinGecko bitcoin price",
+        "url": "https://www.coingecko.com/en/coins/bitcoin"
+      },
+      {
+        "label": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/"
+      }
+    ]
+  },
+  {
     "slug": "macro-receipts-issue-10",
     "title": "Bitcoin rose 2.6%. The Nasdaq 100 rose 6.8%. The rebound skipped bitcoin.",
     "description": "Week ending Nov 27: stocks took back most of the prior week's loss after Nvidia reinstated Jensen Huang, bitcoin took back 14% of its drop, and US spot bitcoin funds sold through the rally.",
