@@ -147,7 +147,7 @@ export default function Home() {
                   I&apos;m a Machine Learning Engineer and PhD candidate in
                   Materials Science &amp; Engineering at{" "}
                   <strong>Johns Hopkins University</strong>, advised by Prof.
-                  Paulette Clancy, graduating December 2026. My work sits at the
+                  Paulette Clancy, graduating February 2027. My work sits at the
                   intersection of machine learning and physical simulation —
                   building systems that learn from atomistic data to accelerate
                   scientific discovery.
