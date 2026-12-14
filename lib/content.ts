@@ -208,7 +208,7 @@ export const education = [
   {
     degree: "Ph.D. in Materials Science & Engineering",
     org: "Johns Hopkins University",
-    period: "2022 \u2013 Dec 2026 (expected)",
+    period: "2022 \u2013 Feb 2027 (expected)",
     detail: "M.S. 2024 \u00b7 Advisor: Prof. Paulette Clancy \u00b7 Dissertation: physics-informed ML for scientific discovery",
   },
   {
