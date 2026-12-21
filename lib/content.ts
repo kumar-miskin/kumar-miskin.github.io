@@ -276,6 +276,252 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    "slug": "macro-receipts-issue-13",
+    "title": "Stocks erased last week's losses. Bitcoin didn't follow.",
+    "date": "December 21, 2026",
+    "description": "From the Dec 11 to Dec 18 Friday closes, the S&P 500 gained 3.33% and the Nasdaq 100 gained 5.75%. Both also finished above their Dec 4 closes, a separate two-week comparison. Bitcoin fell 1.81% on Coinbase over the same 4 PM ET Friday-to-Friday window. The scorecard's Bitcoin row instead uses UTC day-end prices.",
+    "readingTime": "4 min read",
+    "tags": [
+      "Macro Receipts",
+      "Bitcoin",
+      "Markets"
+    ],
+    "links": [
+      {
+        "label": "Original on Priced In (Substack)",
+        "url": "https://miskinkp.substack.com/p/stocks-erased-last-weeks-losses-bitcoin"
+      },
+      {
+        "label": "S&P 500 history",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+      },
+      {
+        "label": "Reuters close and weekly recap",
+        "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-weighs-on-chip-rally-5095535"
+      },
+      {
+        "label": "Nasdaq index history",
+        "url": "https://indexes.nasdaqomx.com/Index/ExportHistory/NDX?endDate=2026-12-19T00%3A00%3A00.000&startDate=2025-12-19T00%3A00%3A00.000&timeOfDay=EOD"
+      },
+      {
+        "label": "FRED daily Nasdaq 100",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?cosd=2026-12-01&id=NASDAQ100"
+      },
+      {
+        "label": "Nvidia",
+        "url": "https://finance.yahoo.com/quote/NVDA/history/"
+      },
+      {
+        "label": "Strategy",
+        "url": "https://finance.yahoo.com/quote/MSTR/history/"
+      },
+      {
+        "label": "Issue 12",
+        "url": "https://miskinkp.substack.com/p/the-fed-hiked-treasury-yields-fell"
+      },
+      {
+        "label": "gold",
+        "url": "https://finance.yahoo.com/quote/GC%3DF/history/"
+      },
+      {
+        "label": "WTI crude",
+        "url": "https://finance.yahoo.com/quote/CL%3DF/history/"
+      },
+      {
+        "label": "U.S. Treasury daily par yields",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve"
+      },
+      {
+        "label": "Fed H.15",
+        "url": "https://www.federalreserve.gov/RELEASES/H15/"
+      },
+      {
+        "label": "Dec 9 FOMC statement",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      },
+      {
+        "label": "CoinGecko daily history",
+        "url": "https://www.coingecko.com/en/coins/bitcoin/historical_data"
+      },
+      {
+        "label": "timestamp convention",
+        "url": "https://docs.coingecko.com/reference/coins-id-history"
+      },
+      {
+        "label": "Dec 11 candles",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-11T20%3A55%3A00Z&end=2026-12-11T21%3A10%3A00Z&granularity=300"
+      },
+      {
+        "label": "Dec 18 candles",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-18T20%3A55%3A00Z&end=2026-12-18T21%3A10%3A00Z&granularity=300"
+      },
+      {
+        "label": "candle methodology",
+        "url": "https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles"
+      },
+      {
+        "label": "PCE and income release",
+        "url": "https://www.bea.gov/node/43028"
+      },
+      {
+        "label": "GDP release",
+        "url": "https://www.bea.gov/node/43027"
+      },
+      {
+        "label": "Census release calendar",
+        "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+      },
+      {
+        "label": "NYSE holiday hours",
+        "url": "https://www.nyse.com/trade/hours-calendars/"
+      }
+    ],
+    "body": [
+      {
+        "type": "heading",
+        "text": "The week in eight numbers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dec 11 to Dec 18 for stocks, futures and Treasury yields. Bitcoin: Dec 13 to Dec 20, UTC day ends."
+      },
+      {
+        "type": "list",
+        "items": [
+          "S&P 500: 7,066.17 to 7,301.33 (+3.33%)",
+          "Nasdaq 100: 26,312.85 to 27,826.76 (+5.75%)",
+          "Nvidia (NVDA): $127.53 to $141.22 (+10.73%)",
+          "Strategy (MSTR): $60.16 to $59.15 (−1.68%)",
+          "Gold futures: $3,743.70 to $3,677.90 per troy ounce (−1.76%)",
+          "WTI crude futures: $77.20 to $80.69 per barrel (+4.52%)",
+          "Bitcoin: $47,577 to $46,416 · Dec 13 to Dec 20 UTC day ends (−2.44%)",
+          "10-year Treasury yield: 4.88% to 4.98% (+10 bp)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Equities use regular-session closes, price only. Gold and WTI use quoted futures histories. Treasury yields use official daily readings. The 4 PM ET Bitcoin comparison is separate from this scorecard."
+      },
+      {
+        "type": "paragraph",
+        "text": "Stocks"
+      },
+      {
+        "type": "heading",
+        "text": "The rally came in the last three sessions"
+      },
+      {
+        "type": "paragraph",
+        "text": "By Tuesday's close, the S&P 500 was down 2.44% from the previous Friday and the Nasdaq 100 was down 2.22%. From Tuesday's close through Friday, they gained 5.92% and 8.16%, respectively. Both finished above their Dec 4 closes, wiping out the prior week's losses."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nvidia led the four lines on the chart with a 10.73% weekly gain. Strategy rose from its Wednesday close but still finished the week down 1.68%. The two stocks ended up on opposite sides of the same rebound."
+      },
+      {
+        "type": "image",
+        "src": "/writing/macro-receipts-issue-13/issue13-markets.png",
+        "alt": "S&P 500, Nasdaq 100, Nvidia and Strategy at each session close from December 11 to December 18. Each starts at $1,000. Nvidia finished highest and Strategy below $1,000.",
+        "caption": "Each line scales a price series to $1,000 at the Dec 11 close. Session closes are equally spaced; the gap from one Friday to Monday spans a weekend. Price changes only, not total returns.",
+        "width": 1360,
+        "height": 720
+      },
+      {
+        "type": "paragraph",
+        "text": "Bitcoin"
+      },
+      {
+        "type": "heading",
+        "text": "A weekend bounce doesn't change Friday's close"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bitcoin fell 7.52% from the Dec 13 UTC close to $43,998 at Wednesday's UTC close. It finished Sunday at $46,416, 5.50% above Wednesday's UTC close but below Saturday's."
+      },
+      {
+        "type": "paragraph",
+        "text": "On the stock-market clock, Coinbase's last five-minute candle ending at 4 PM ET on the two Fridays went from $46,476 to $45,637, down 1.81%. That comparison lines up the timing with the stock closes. The scorecard and chart use CoinGecko's UTC day ends instead, and Coinbase is one venue, not a global Bitcoin fixing."
+      },
+      {
+        "type": "image",
+        "src": "/writing/macro-receipts-issue-13/issue13-bitcoin.png",
+        "alt": "Daily Bitcoin prices from December 13 through December 20, recovering after the December 16 UTC close.",
+        "caption": "CoinGecko USD snapshots. Midnight UTC on the source date is the close of the preceding UTC day.",
+        "width": 1360,
+        "height": 720
+      },
+      {
+        "type": "paragraph",
+        "text": "Rates and prices"
+      },
+      {
+        "type": "heading",
+        "text": "The 10-year took back most of last week's drop"
+      },
+      {
+        "type": "paragraph",
+        "text": "The 10-year Treasury yield rose 10 basis points, from 4.88% to 4.98%, after falling 13 basis points the prior week. It reached 4.99% on Thursday before slipping one basis point on Friday. The 2-year yield rose 7 basis points from 4.74% to 4.81% over the week, leaving the gap between them at 17 basis points, up from 14."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Fed's 4.00% to 4.25% target is for the overnight federal funds rate. The 10-year Treasury yield is a market rate for a different maturity. It fell in the hike week and rose the next week without another change in the target range. The yield readings show what moved, not why it moved."
+      },
+      {
+        "type": "image",
+        "src": "/writing/macro-receipts-issue-13/issue13-treasuries.png",
+        "alt": "Two-year and ten-year daily U.S. Treasury par yields. Both finished above their previous Friday readings.",
+        "caption": "U.S. Treasury daily par yields. The Dec 18 Treasury observation comes after the Dec 17 data in the Fed's Dec 18 H.15 release.",
+        "width": 1360,
+        "height": 720
+      },
+      {
+        "type": "paragraph",
+        "text": "Gold futures fell 1.76% while WTI crude futures gained 4.52%. Those are changes in the quoted futures series, not retail fuel prices or the return on holding one contract through a roll."
+      },
+      {
+        "type": "heading",
+        "text": "The week ahead"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Wed, Dec 23 · 8:30 AM ET: November personal income and outlays, including PCE inflation; third estimate of Q3 GDP; and November advance durable goods orders.",
+          "Wed, Dec 23 · 10:00 AM ET: November new residential sales.",
+          "Thu, Dec 24 · 1:00 PM ET: NYSE equities close early on Christmas Eve.",
+          "Fri, Dec 25: NYSE equities closed for Christmas Day."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sources and timing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Stocks: S&P 500 history and Reuters close and weekly recap; Nasdaq index history and FRED daily Nasdaq 100; Nvidia; Strategy; and Issue 12 for the prior week's close."
+      },
+      {
+        "type": "paragraph",
+        "text": "Futures and rates: gold, WTI crude, U.S. Treasury daily par yields, Fed H.15 and the Dec 9 FOMC statement."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bitcoin: CoinGecko daily history and its timestamp convention; Coinbase Dec 11 candles, Dec 18 candles and candle methodology."
+      },
+      {
+        "type": "paragraph",
+        "text": "Calendar: BEA's PCE and income release and GDP release, the Census release calendar, and NYSE holiday hours."
+      },
+      {
+        "type": "paragraph",
+        "text": "Single-feed series: the full daily Nvidia, Strategy, gold and WTI price histories use Yahoo Finance; CoinGecko supplies the daily Bitcoin series, and Coinbase supplies the separate Friday comparison. The scorecard labels the UTC dates, and the Friday comparison ends at 4 PM ET."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prices, clock conventions and release schedules checked December 20, 2026. Not investment advice."
+      }
+    ]
+  },
+  {
     "slug": "macro-receipts-issue-11",
     "title": "Stocks ended flat. Bitcoin fell 19.8%.",
     "description": "Week ending Dec 4: the S&P 500 closed 42 cents below where it started, hiding a Friday AI selloff, a negative jobs report, and bitcoin's worst leg down this year.",
