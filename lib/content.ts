@@ -276,6 +276,256 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    "slug": "macro-receipts-issue-14",
+    "title": "Stocks rose again. This time Bitcoin came too.",
+    "date": "December 28, 2026",
+    "description": "From Friday, Dec 18 to Thursday's early Christmas Eve close, the S&P 500 gained 1.78% and the Nasdaq 100 gained 0.64%. Bitcoin rose 8.64% on Coinbase between those same two stock-market closes. Consumers, meanwhile, got a lot gloomier.",
+    "readingTime": "3 min read",
+    "tags": [
+      "Macro Receipts",
+      "Bitcoin",
+      "Markets"
+    ],
+    "links": [
+      {
+        "label": "Original on Priced In (Substack)",
+        "url": "https://miskinkp.substack.com/p/stocks-rose-again-this-time-bitcoin"
+      },
+      {
+        "label": "S&P 500 history",
+        "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+      },
+      {
+        "label": "AP weekly recap",
+        "url": "https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927"
+      },
+      {
+        "label": "FRED Nasdaq 100",
+        "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+      },
+      {
+        "label": "Nvidia",
+        "url": "https://finance.yahoo.com/quote/NVDA/history/"
+      },
+      {
+        "label": "Strategy",
+        "url": "https://finance.yahoo.com/quote/MSTR/history/"
+      },
+      {
+        "label": "gold",
+        "url": "https://finance.yahoo.com/quote/GC%3DF/history/"
+      },
+      {
+        "label": "WTI crude",
+        "url": "https://finance.yahoo.com/quote/CL%3DF/history/"
+      },
+      {
+        "label": "U.S. Treasury daily par yields",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?_format=csv&field_tdr_date_value_month=202612&page=&type=daily_treasury_yield_curve"
+      },
+      {
+        "label": "CoinGecko daily history",
+        "url": "https://www.coingecko.com/en/coins/bitcoin/historical_data"
+      },
+      {
+        "label": "timestamp convention",
+        "url": "https://docs.coingecko.com/reference/coins-id-history"
+      },
+      {
+        "label": "Dec 18",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-18T20%3A55%3A00Z&end=2026-12-18T21%3A00%3A00Z&granularity=300"
+      },
+      {
+        "label": "Dec 24",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-24T17%3A55%3A00Z&end=2026-12-24T18%3A00%3A00Z&granularity=300"
+      },
+      {
+        "label": "income and price release",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      },
+      {
+        "label": "GDP release",
+        "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+      },
+      {
+        "label": "Conference Board confidence release",
+        "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+      },
+      {
+        "label": "Census",
+        "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+      },
+      {
+        "label": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      },
+      {
+        "label": "NYSE hours",
+        "url": "https://www.nyse.com/trade/hours-calendars/"
+      },
+      {
+        "label": "The Market Hour",
+        "url": "https://themarkethour.com/economy/week-ahead-fed-minutes-treasury-auctions-new-years-dec-28-2026"
+      }
+    ],
+    "body": [
+      {
+        "type": "heading",
+        "text": "The week in eight numbers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dec 18 to Dec 24 for stocks, futures and Treasury yields. Bitcoin: Dec 20 to Dec 27, UTC day ends."
+      },
+      {
+        "type": "list",
+        "items": [
+          "S&P 500: 7,301.33 to 7,430.93 (+1.78%)",
+          "Nasdaq 100: 27,826.76 to 28,003.51 (+0.64%)",
+          "Nvidia (NVDA): $141.22 to $141.83 (+0.43%)",
+          "Strategy (MSTR): $59.15 to $65.90 (+11.41%)",
+          "Gold futures: $3,677.90 to $3,651.50 per troy ounce (−0.72%)",
+          "WTI crude futures: $81.25 to $80.63 per barrel (−0.76%)",
+          "Bitcoin: $46,416 to $49,238 · Dec 20 to Dec 27 UTC day ends (+6.08%)",
+          "10-year Treasury yield: 4.98% to 5.04% (+6 bp)"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It was a four-session week: stocks closed early Thursday and were shut Friday. Equities are price only. Gold and WTI use quoted futures histories."
+      },
+      {
+        "type": "heading",
+        "text": "Stocks"
+      },
+      {
+        "type": "heading",
+        "text": "A second winning week, without much help from Nvidia"
+      },
+      {
+        "type": "paragraph",
+        "text": "The S&P 500 slipped on Tuesday and rose the other three days. It was its second straight weekly gain, and the AP put it back within 5% of its record."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nvidia added only 0.43% for the week after dropping on Tuesday. Strategy, which holds a large amount of Bitcoin, jumped 11.41%."
+      },
+      {
+        "type": "image",
+        "src": "/writing/macro-receipts-issue-14/issue14-markets.png",
+        "alt": "S&P 500, Nasdaq 100, Nvidia and Strategy at each close from December 18 to December 24, each starting at $1,000. Strategy finished well above the others.",
+        "caption": "Each line scales a price series to $1,000 at the Dec 18 close. Price changes only, not total returns.",
+        "width": 1360,
+        "height": 720
+      },
+      {
+        "type": "heading",
+        "text": "Bitcoin"
+      },
+      {
+        "type": "heading",
+        "text": "Up on both clocks"
+      },
+      {
+        "type": "paragraph",
+        "text": "On the stock-market clock, Coinbase's last five-minute candle before the close went from $45,637 on Friday, Dec 18 (4 PM ET) to $49,582 on Dec 24 (1 PM ET), up 8.64%. That's one exchange's price, not a market-wide one."
+      },
+      {
+        "type": "paragraph",
+        "text": "Using UTC day ends, it first fell 3.06% to $44,995 on Monday, then stood at $49,238 at Sunday's close, up 6.08% from the previous Sunday. Last week it missed the stock rally. This week it didn't."
+      },
+      {
+        "type": "image",
+        "src": "/writing/macro-receipts-issue-14/issue14-bitcoin.png",
+        "alt": "Daily Bitcoin prices at UTC day end from December 20 through December 27, dipping on December 21 and rising afterwards.",
+        "caption": "CoinGecko USD snapshots. A midnight UTC stamp is the close of the preceding day.",
+        "width": 1360,
+        "height": 720
+      },
+      {
+        "type": "heading",
+        "text": "The economy"
+      },
+      {
+        "type": "heading",
+        "text": "Strong growth, sticky prices, a gloomier mood"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Fed's preferred price gauge rose 3.8% in the year to November. Without food and energy it rose 3.4%. From October to November, the two rose 0.1% and 0.2%."
+      },
+      {
+        "type": "paragraph",
+        "text": "The final estimate of third-quarter growth held at a 4.3% annual rate. The Conference Board's consumer confidence index, though, fell 10.2 points to 92.2 in December, giving back nearly all of November's jump."
+      },
+      {
+        "type": "heading",
+        "text": "Rates and prices"
+      },
+      {
+        "type": "heading",
+        "text": "The 10-year finished above 5%"
+      },
+      {
+        "type": "paragraph",
+        "text": "The 10-year Treasury yield rose 6 basis points, from 4.98% to 5.04%. The 2-year rose 4 to 4.85%, so the gap between them went from 17 to 19 basis points."
+      },
+      {
+        "type": "image",
+        "src": "/writing/macro-receipts-issue-14/issue14-treasuries.png",
+        "alt": "Two-year and ten-year U.S. Treasury par yields from December 18 to 24. The ten-year rose from 4.98% to 5.04%.",
+        "caption": "U.S. Treasury daily par yields.",
+        "width": 1360,
+        "height": 720
+      },
+      {
+        "type": "paragraph",
+        "text": "Gold futures fell 0.72% and WTI crude futures fell 0.76%. The WTI series now shows $81.25 for Dec 18, not the $80.69 printed last week, so this week's change uses the series' current values."
+      },
+      {
+        "type": "heading",
+        "text": "The week ahead"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Mon, Dec 28 · 8:30 AM ET: Census advance report on November goods trade and wholesale and retail inventories.",
+          "Wed, Dec 30 · 2:00 PM ET: Minutes of the Fed meeting on December 8 and 9, when it raised rates a quarter point.",
+          "Thu, Dec 31 · 8:30 AM ET: Weekly jobless claims. Stocks trade a full session; bonds are set to close early at 2:00 PM.",
+          "Fri, Jan 1: U.S. stock and bond markets closed for New Year's Day."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sources and timing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Stocks: S&P 500 history, AP weekly recap, FRED Nasdaq 100, Nvidia and Strategy."
+      },
+      {
+        "type": "paragraph",
+        "text": "Futures and rates: gold, WTI crude and U.S. Treasury daily par yields."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bitcoin: CoinGecko daily history and its timestamp convention; Coinbase Dec 18 and Dec 24 candles."
+      },
+      {
+        "type": "paragraph",
+        "text": "Economy: BEA's income and price release and GDP release; Conference Board confidence release."
+      },
+      {
+        "type": "paragraph",
+        "text": "Calendar: Census, Federal Reserve, NYSE hours and The Market Hour."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prices and schedules checked December 27, 2026. Not investment advice."
+      }
+    ]
+  },
+  {
     "slug": "macro-receipts-issue-13",
     "title": "Stocks erased last week's losses. Bitcoin didn't follow.",
     "date": "December 21, 2026",
